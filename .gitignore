@@ -3,4 +3,4 @@
 *.tfstate.backup
 *.tfvars
 .env
-
+gcp-key.json
