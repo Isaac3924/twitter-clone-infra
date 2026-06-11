@@ -3,3 +3,9 @@ variable "project_id" {
   type = string
   default = "twitter-clone-api-495419"
 }
+
+variable "database_url" {
+  description = "The Neon PostgreSAL Database URL"
+  type = string
+  sensitive = true
+}

@@ -4,3 +4,4 @@
 *.tfvars
 .env
 gcp-key.json
+terraform.tfvars
